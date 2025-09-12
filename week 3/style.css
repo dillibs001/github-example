@@ -48,3 +48,21 @@
        
 
     }
+
+    .grid-container {
+        /* display: grid;
+        grid-template-columns: repeat (2, 1fr);
+        grid-template-rows: auto auto; */
+        /* дар: 10px; */
+        display: grid;
+        grid-template-columns: repeat sp;
+        /* grid-template-rows: 500px 500px; */ row-gap: 10px; padding: 20px;
+        background-color: •lightgray;
+        }
+        .grid-item 
+        { background-color: •lightcoral;
+        padding: 20px;
+        text-align: center;
+        border: 1px solid Oblack;
+        height: 500px;
+        }
